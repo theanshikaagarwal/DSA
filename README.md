@@ -19,8 +19,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/theanshikaagarwal/DSA/tree/master/0219-contains-duplicate-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/theanshikaagarwal/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/theanshikaagarwal/DSA/tree/master/0219-contains-duplicate-ii) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/theanshikaagarwal/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
